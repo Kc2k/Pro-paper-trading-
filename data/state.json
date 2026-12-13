@@ -1,0 +1,12 @@
+
+{
+  "balance": 5000,
+  "realized_pnl": 0,
+  "positions": [],
+  "history": [],
+  "markets": [],
+  "backtests": [],
+  "last_alerts": {},
+  "updated_at": null,
+  "mode": "PAPER ONLY"
+}
