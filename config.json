@@ -1,0 +1,10 @@
+{
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT"
+  ],
+  "active_strategy": "EMA Crossover",
+  "paper_balance": 5000
+}
